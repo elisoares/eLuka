@@ -1,0 +1,5 @@
+{
+  "files.exclude": { "**/build.noindex": true, "**/.build": true },
+  "search.exclude": { "**/build.noindex": true, "**/.build": true },
+  "editor.fontSize": 14
+}

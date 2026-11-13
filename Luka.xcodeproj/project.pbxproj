@@ -1,0 +1,75 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6CC4F7A3A0E9606CB6370733 /* ColorPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09A84D15E3A6CFF9164CCF3F; };
+		AE22FFE96DE0A2C3AC3FD433 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019A24AADE226A9C92F8C4C7; };
+		B07746B6CEDCB009AFE68853 /* EdgeTTS.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEAD96735B0B16A878C1F6A8; };
+		D36AD159D5F255E157617FEB /* LukaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9321752D1105EB4AA98DCD62; };
+		2BB07E921B19E99224921F3B /* SpeechManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BCFDDAAA13AF3B8240B84CD; };
+		E6CC2D649E699451B719A5A3 /* TextViewRepresentable.swift in Sources */ = {isa = PBXBuildFile; fileRef = A3485BA1E8E86CF761CF3107; };
+		284A3647853C9F28363AD816 /* VoiceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19927A7F946BB720B77D4592; };
+		C1442AF7B193D0FBBEDDBA48 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 9958772BFB6D4F1865888A5F; };
+		F028A3460F84BD80DE11C5E8 /* luka_tts.py in Resources */ = {isa = PBXBuildFile; fileRef = 98C40302BC723FF134B9D0AC; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09A84D15E3A6CFF9164CCF3F /* ColorPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ColorPalette.swift; path = "Sources/Luka/ColorPalette.swift"; sourceTree = SOURCE_ROOT; };
+		019A24AADE226A9C92F8C4C7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = "Sources/Luka/ContentView.swift"; sourceTree = SOURCE_ROOT; };
+		BEAD96735B0B16A878C1F6A8 /* EdgeTTS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = EdgeTTS.swift; path = "Sources/Luka/EdgeTTS.swift"; sourceTree = SOURCE_ROOT; };
+		9321752D1105EB4AA98DCD62 /* LukaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LukaApp.swift; path = "Sources/Luka/LukaApp.swift"; sourceTree = SOURCE_ROOT; };
+		6BCFDDAAA13AF3B8240B84CD /* SpeechManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpeechManager.swift; path = "Sources/Luka/SpeechManager.swift"; sourceTree = SOURCE_ROOT; };
+		A3485BA1E8E86CF761CF3107 /* TextViewRepresentable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TextViewRepresentable.swift; path = "Sources/Luka/TextViewRepresentable.swift"; sourceTree = SOURCE_ROOT; };
+		19927A7F946BB720B77D4592 /* VoiceCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = VoiceCatalog.swift; path = "Sources/Luka/VoiceCatalog.swift"; sourceTree = SOURCE_ROOT; };
+		9958772BFB6D4F1865888A5F /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; name = AppIcon.icns; path = "AppIcon.icns"; sourceTree = SOURCE_ROOT; };
+		98C40302BC723FF134B9D0AC /* luka_tts.py */ = {isa = PBXFileReference; lastKnownFileType = text.script.python; name = luka_tts.py; path = "Helper/luka_tts.py"; sourceTree = SOURCE_ROOT; };
+		78CBAB868CBF85EDD71196C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = "Info.plist"; sourceTree = SOURCE_ROOT; };
+		F5BF48AA40CAD7891EB709FC /* Luka.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Luka.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8F51EF3B9040A527832BEBBA = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		63A9F0EA7BB98050796B649E = {isa = PBXGroup; children = (CA452AC6DB53E1C10D6D7F5F, 36DD8FEC2A722EA27EAAF5D5, 78CBAB868CBF85EDD71196C6, 3936A56E033FE156B0D38F79); sourceTree = "<group>"; };
+		CA452AC6DB53E1C10D6D7F5F /* Sources */ = {isa = PBXGroup; children = (09A84D15E3A6CFF9164CCF3F, 019A24AADE226A9C92F8C4C7, BEAD96735B0B16A878C1F6A8, 9321752D1105EB4AA98DCD62, 6BCFDDAAA13AF3B8240B84CD, A3485BA1E8E86CF761CF3107, 19927A7F946BB720B77D4592); name = Sources; sourceTree = "<group>"; };
+		36DD8FEC2A722EA27EAAF5D5 /* Recursos */ = {isa = PBXGroup; children = (9958772BFB6D4F1865888A5F, 98C40302BC723FF134B9D0AC); name = Recursos; sourceTree = "<group>"; };
+		3936A56E033FE156B0D38F79 /* Products */ = {isa = PBXGroup; children = (F5BF48AA40CAD7891EB709FC); name = Products; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* Luka */ = {isa = PBXNativeTarget; buildConfigurationList = 8582278AB0FCF0C9C770C23C; buildPhases = (76FCC2EC1EB74D2B03290645, 8F51EF3B9040A527832BEBBA, 8922D64A63208C6A4E0FB5CE); buildRules = (); dependencies = (); name = Luka; productName = Luka; productReference = F5BF48AA40CAD7891EB709FC; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC844ABCCFC0D132D087C1C = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastSwiftUpdateCheck = 1500; LastUpgradeCheck = 1500; }; buildConfigurationList = 9F678EDCEDC599DD6DB6E2B3; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 63A9F0EA7BB98050796B649E; productRefGroup = 3936A56E033FE156B0D38F79; projectDirPath = ""; projectRoot = ""; targets = (42AEFBAE01D2DFD981F7DA7D); };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8922D64A63208C6A4E0FB5CE = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (C1442AF7B193D0FBBEDDBA48, F028A3460F84BD80DE11C5E8); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		76FCC2EC1EB74D2B03290645 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (6CC4F7A3A0E9606CB6370733, AE22FFE96DE0A2C3AC3FD433, B07746B6CEDCB009AFE68853, D36AD159D5F255E157617FEB, 2BB07E921B19E99224921F3B, E6CC2D649E699451B719A5A3, 284A3647853C9F28363AD816); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0D252799771C4C4A06A441B0 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = dwarf; ONLY_ACTIVE_ARCH = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; }; name = Debug; };
+		19EDB09F55EFE8A60769961E /* Release */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; MACOSX_DEPLOYMENT_TARGET = 14.0; SDKROOT = macosx; SWIFT_VERSION = 5.0; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; SWIFT_COMPILATION_MODE = wholemodule; }; name = Release; };
+		E84B6534D20ECCF00AF6A25E /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; CODE_SIGNING_ALLOWED = YES; COMBINE_HIDPI_IMAGES = YES; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Info.plist; PRODUCT_BUNDLE_IDENTIFIER = app.luka.Luka; PRODUCT_NAME = Luka; ENABLE_USER_SCRIPT_SANDBOXING = NO;}; name = Debug; };
+		731ADFCD3973EA48E8A0A806 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Manual; CODE_SIGN_IDENTITY = "-"; CODE_SIGNING_ALLOWED = YES; COMBINE_HIDPI_IMAGES = YES; ENABLE_HARDENED_RUNTIME = NO; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = Info.plist; PRODUCT_BUNDLE_IDENTIFIER = app.luka.Luka; PRODUCT_NAME = Luka; ENABLE_USER_SCRIPT_SANDBOXING = NO;}; name = Release; };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9F678EDCEDC599DD6DB6E2B3 = {isa = XCConfigurationList; buildConfigurations = (0D252799771C4C4A06A441B0, 19EDB09F55EFE8A60769961E); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		8582278AB0FCF0C9C770C23C = {isa = XCConfigurationList; buildConfigurations = (E84B6534D20ECCF00AF6A25E, 731ADFCD3973EA48E8A0A806); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C;
+}

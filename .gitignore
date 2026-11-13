@@ -1,0 +1,7 @@
+.build/
+build.noindex/
+build/
+*.xcuserdatad/
+xcuserdata/
+DerivedData/
+.DS_Store
