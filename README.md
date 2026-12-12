@@ -1,6 +1,18 @@
+<p align="center"><img src="docs/eluka-icon.png" alt="Ícone do eLuka" width="128"></p>
+
 # eLuka
 
 Leitor de texto em voz alta para macOS (SwiftUI + AVSpeechSynthesizer). Requer macOS 14+ e Xcode 15+.
+
+<p align="center"><img src="docs/eluka-window.png" alt="Janela do eLuka: voz, velocidade, volume, tom, equalizador e área de texto" width="640"></p>
+
+## O que tem na janela
+
+- **Voz, idioma, velocidade, volume e tom** no topo, com o botão Padrão para voltar aos valores originais.
+- **Equalizador** com o cronômetro e as barras de nível, e as predefinições para as vozes Microsoft.
+- **Play, Pause, Voltar, Stop, Colar e Limpar** ao lado do equalizador.
+- **Área de texto** para colar ou digitar, com a palavra atual destacada durante a leitura.
+- **Barra de status** com o estado, a contagem de palavras e caracteres e o tempo estimado de leitura.
 
 ## Compilar
 
