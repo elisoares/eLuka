@@ -2,9 +2,9 @@
 import PackageDescription
 
 let package = Package(
-    name: "Luka",
+    name: "eLuka",
     platforms: [.macOS(.v14)],
     targets: [
-        .executableTarget(name: "Luka", path: "Sources/Luka")
+        .executableTarget(name: "eLuka", path: "Sources/eLuka")
     ]
 )

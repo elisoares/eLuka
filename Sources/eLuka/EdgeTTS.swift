@@ -6,10 +6,10 @@ import Accelerate
 enum EdgeEngine {
     static var supportDir: URL {
         FileManager.default.urls(for: .applicationSupportDirectory, in: .userDomainMask)[0]
-            .appendingPathComponent("Luka", isDirectory: true)
+            .appendingPathComponent("eLuka", isDirectory: true)
     }
     static var pythonURL: URL { supportDir.appendingPathComponent("venv/bin/python") }
-    static var scriptURL: URL? { Bundle.main.url(forResource: "luka_tts", withExtension: "py") }
+    static var scriptURL: URL? { Bundle.main.url(forResource: "eluka_tts", withExtension: "py") }
 
     static var isAvailable: Bool {
         scriptURL != nil && FileManager.default.isExecutableFile(atPath: pythonURL.path)
@@ -18,7 +18,7 @@ enum EdgeEngine {
 
 /// Equalizador de 5 bandas (aplicado às vozes Microsoft) + barras de nível ao vivo.
 enum EQ {
-    static let key = "luka.eq"
+    static let key = "eluka.eq"
     static let frequencies: [Float] = [100, 400, 1000, 3000, 8000]
     static let labels = ["100 Hz", "400 Hz", "1 kHz", "3 kHz", "8 kHz"]
     static let flat = "0,0,0,0,0"
@@ -373,12 +373,12 @@ final class EdgeSpeaker: NSObject {
 
     private static func synthesize(text: String, voice: String, rate: String, pitch: String) throws -> (URL, [(Double, String)]) {
         guard let script = EdgeEngine.scriptURL else {
-            throw NSError(domain: "Luka", code: 10, userInfo: [NSLocalizedDescriptionKey: "Motor Microsoft não encontrado no app."])
+            throw NSError(domain: "eLuka", code: 10, userInfo: [NSLocalizedDescriptionKey: "Motor Microsoft não encontrado no app."])
         }
         let tmp = FileManager.default.temporaryDirectory
         let id = UUID().uuidString
-        let textURL = tmp.appendingPathComponent("luka-\(id).txt")
-        let audioURL = tmp.appendingPathComponent("luka-\(id).mp3")
+        let textURL = tmp.appendingPathComponent("eluka-\(id).txt")
+        let audioURL = tmp.appendingPathComponent("eluka-\(id).mp3")
         try text.write(to: textURL, atomically: true, encoding: .utf8)
         defer { try? FileManager.default.removeItem(at: textURL) }
 
@@ -399,7 +399,7 @@ final class EdgeSpeaker: NSObject {
             try? FileManager.default.removeItem(at: audioURL)
             let msg = String(data: errData, encoding: .utf8)?
                 .split(separator: "\n").last.map(String.init) ?? "erro desconhecido"
-            throw NSError(domain: "Luka", code: 11, userInfo: [
+            throw NSError(domain: "eLuka", code: 11, userInfo: [
                 NSLocalizedDescriptionKey: "Voz Microsoft falhou (precisa de internet): \(msg)"
             ])
         }

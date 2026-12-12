@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Helper do Luka: sintetiza um trecho com as vozes neurais da Microsoft (edge-tts).
+"""Helper do eLuka: sintetiza um trecho com as vozes neurais da Microsoft (edge-tts).
 
 Grava o MP3 em --out e imprime, uma por linha, as fronteiras de palavra em JSON:
 {"t": <segundos>, "w": "<palavra>"}

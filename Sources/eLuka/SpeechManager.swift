@@ -2,10 +2,10 @@ import AVFoundation
 import AppKit
 
 enum SettingsKey {
-    static let voiceID = "luka.voiceID"
-    static let rate = "luka.rate"
-    static let volume = "luka.volume"
-    static let pitch = "luka.pitch"
+    static let voiceID = "eluka.voiceID"
+    static let rate = "eluka.rate"
+    static let volume = "eluka.volume"
+    static let pitch = "eluka.pitch"
 }
 
 /// Lê as escolhas persistidas pelos @AppStorage da interface.

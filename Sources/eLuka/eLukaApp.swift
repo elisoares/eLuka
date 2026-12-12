@@ -26,7 +26,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
 }
 
 @main
-struct LukaApp: App {
+struct eLukaApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
 
     @StateObject private var speech: SpeechManager
@@ -40,7 +40,7 @@ struct LukaApp: App {
     }
 
     var body: some Scene {
-        Window("Luka", id: "main") {
+        Window("eLuka", id: "main") {
             ContentView()
                 .environmentObject(speech)
                 .environmentObject(model)

@@ -132,7 +132,7 @@ final class AppModel: NSObject, ObservableObject {
             ?? (try? String(contentsOf: url, usedEncoding: &encoding))
             ?? (try? String(contentsOf: url, encoding: .isoLatin1))
         guard let content else {
-            NSAlert(error: NSError(domain: "Luka", code: 1, userInfo: [
+            NSAlert(error: NSError(domain: "eLuka", code: 1, userInfo: [
                 NSLocalizedDescriptionKey: "Não foi possível ler o arquivo como texto."
             ])).runModal()
             return
@@ -145,7 +145,7 @@ final class AppModel: NSObject, ObservableObject {
     func exportText() {
         let panel = NSSavePanel()
         panel.allowedContentTypes = [.plainText]
-        panel.nameFieldStringValue = "Luka.txt"
+        panel.nameFieldStringValue = "eLuka.txt"
         panel.canCreateDirectories = true
         guard panel.runModal() == .OK, let url = panel.url else { return }
         do {
@@ -168,7 +168,7 @@ struct ContentView: View {
     @AppStorage(SettingsKey.volume) private var volume = 1.0
     @AppStorage(SettingsKey.pitch) private var pitch = 1.0
     @AppStorage(EQ.key) private var eqString = EQ.flat
-    @AppStorage("luka.eqOpen") private var eqOpen = true
+    @AppStorage("eluka.eqOpen") private var eqOpen = true
 
     var body: some View {
         VStack(spacing: 12) {

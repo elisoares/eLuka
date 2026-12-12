@@ -2,22 +2,22 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Luka: compilar e instalar (⇧⌘B)",
+      "label": "eLuka: compilar e instalar (⇧⌘B)",
       "type": "shell",
-      "command": "pkill -x Luka; ./build.sh && rm -rf /Applications/Luka.app && cp -R build.noindex/Luka.app /Applications/Luka.app && open /Applications/Luka.app",
+      "command": "pkill -x eLuka; ./build.sh && rm -rf /Applications/eLuka.app && cp -R build.noindex/eLuka.app /Applications/eLuka.app && open /Applications/eLuka.app",
       "group": { "kind": "build", "isDefault": true },
       "presentation": { "reveal": "always", "panel": "shared", "clear": true },
       "problemMatcher": "$swiftc"
     },
     {
-      "label": "Luka: só compilar",
+      "label": "eLuka: só compilar",
       "type": "shell",
       "command": "./build.sh",
       "group": "build",
       "problemMatcher": "$swiftc"
     },
     {
-      "label": "Luka: registrar Serviços (pbs)",
+      "label": "eLuka: registrar Serviços (pbs)",
       "type": "shell",
       "command": "/System/Library/CoreServices/pbs -flush; /System/Library/CoreServices/pbs -update"
     }

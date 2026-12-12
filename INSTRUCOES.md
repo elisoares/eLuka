@@ -1,27 +1,27 @@
-# Luka — instruções
+# eLuka — instruções
 
 Leitor de texto em voz alta para macOS (SwiftUI). Lê o texto destacando a palavra atual, com vozes neurais da Microsoft (pt-BR, inglês, italiano, alemão) e vozes do sistema como reserva.
 
 ## Estrutura da pasta
 
-    Luka/
+    eLuka/
       Package.swift, Info.plist, build.sh   projeto e build
       AppIcon_1024.png, AppIcon.icns        ícone (modelo E3)
-      Helper/luka_tts.py                    motor das vozes Microsoft (edge-tts)
-      Sources/Luka/                         código: LukaApp, ContentView, SpeechManager,
+      Helper/eluka_tts.py                    motor das vozes Microsoft (edge-tts)
+      Sources/eLuka/                         código: eLukaApp, ContentView, SpeechManager,
                                             TextViewRepresentable, VoiceCatalog,
                                             ColorPalette, EdgeTTS
       Icones/                               modelos de ícone (A–D, E1–E4)
-      build.noindex/Luka.app                        app compilado
+      build.noindex/eLuka.app                        app compilado
 
 ## Compilar e instalar
 
-    cd "/Users/eli/@SafePlace/@Pessoal/apps/Luka"
+    cd eLuka
     ./build.sh
-    rm -rf /Applications/Luka.app && cp -R build.noindex/Luka.app /Applications/Luka.app
-    open /Applications/Luka.app
+    rm -rf /Applications/eLuka.app && cp -R build.noindex/eLuka.app /Applications/eLuka.app
+    open /Applications/eLuka.app
 
-Requisitos: macOS 14+, Xcode ou Command Line Tools, internet (instala/atualiza o edge-tts em ~/Library/Application Support/Luka/venv).
+Requisitos: macOS 14+, Xcode ou Command Line Tools, internet (instala/atualiza o edge-tts em ~/Library/Application Support/eLuka/venv).
 
 Depois de mudar o Info.plist (serviços) ou o ícone, registre de novo:
 
@@ -42,7 +42,7 @@ Selecione um texto em qualquer app, clique com o botão direito > Serviços > **
 
 No topo: 1. Português (Antonio) · 2. Inglês (Andrew) · 3. Italiano (Diego) · 4. Alemão (Conrad). Abaixo, as demais vozes por idioma.
 
-O Luka abre, coloca o texto na janela e lê. A voz escolhida fica como voz atual do app.
+O eLuka abre, coloca o texto na janela e lê. A voz escolhida fica como voz atual do app.
 
 Se o item não aparecer: Ajustes do Sistema > Teclado > Atalhos de Teclado > Serviços > Texto > ligue os itens "Dai Luca, parla!". Alguns apps só mostram Serviços depois de reabertos.
 
@@ -54,8 +54,8 @@ Se o item não aparecer: Ajustes do Sistema > Teclado > Atalhos de Teclado > Ser
 
 ## Editar o projeto
 
-É um Swift Package (sem .xcodeproj). Abra no VS Code: `code Luka.code-workspace` (instale a extensão Swift quando sugerida). Compilar, instalar e abrir o app: ⇧⌘B. Para usar o Xcode (precisa instalar), File > Open > Package.swift.
+É um Swift Package (sem .xcodeproj). Abra no VS Code: `code eLuka.code-workspace` (instale a extensão Swift quando sugerida). Compilar, instalar e abrir o app: ⇧⌘B. Para usar o Xcode (precisa instalar), File > Open > Package.swift.
 
 ## Xcode
 
-Abra `Luka.xcodeproj` (duplo clique). Alvo "Luka", macOS 14+, assinatura ad-hoc. O motor das vozes Microsoft continua vindo do ./build.sh (venv em ~/Library/Application Support/Luka). Se criar/renomear arquivos .swift, adicione-os ao alvo no Xcode. Na 1ª vez, aceite a licença: `sudo xcodebuild -license accept`.
+Abra `eLuka.xcodeproj` (duplo clique). Alvo "eLuka", macOS 14+, assinatura ad-hoc. O motor das vozes Microsoft continua vindo do ./build.sh (venv em ~/Library/Application Support/eLuka). Se criar/renomear arquivos .swift, adicione-os ao alvo no Xcode. Na 1ª vez, aceite a licença: `sudo xcodebuild -license accept`.
